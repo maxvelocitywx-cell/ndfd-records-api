@@ -1,0 +1,22 @@
+{
+  "name": "ndfd-records-api",
+  "version": "1.0.0",
+  "description": "NDFD Temperature Records API Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "grib2-simple": "^1.1.1",
+    "jimp": "^1.6.0",
+    "node-cron": "^4.2.1",
+    "puppeteer": "^24.34.0",
+    "sharp": "^0.34.5"
+  }
+}
